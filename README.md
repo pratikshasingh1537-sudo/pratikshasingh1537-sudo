@@ -32,22 +32,65 @@
 | [Aetherion — DSA Journey](https://github.com/pratikshasingh1537-sudo/Aetherion-DSA_Journey) | An interactive DSA learning prototype built with Next.js, React, TypeScript, Phaser, Tailwind CSS, and Lucide React. |
 | [FreightPilot AI](https://github.com/sachin6298/freightpilot-ai) | Contributed a focused UI fix to improve sign-in button visibility. |
 
-### ✦ Tools I've worked with
+### 🌐 Socials
 
 <p>
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img alt="Phaser" src="https://img.shields.io/badge/Phaser-1D1D1D?style=for-the-badge&logo=phaser&logoColor=white" />
-  <img alt="Tailwind_CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://linkedin.com/in/pratiksha-singh-8010383a3"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a>
+  <a href="https://pinterest.com/girlshadow606"><img alt="Pinterest" src="https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white" /></a>
+  <a href="mailto:pratikshasingh1537@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
 </p>
 
-### ✦ Currently learning
+### 💻 Tech stack
 
-Data structures & algorithms, C++, and building better software through hands-on projects.
+<p>
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white" />
+  <img alt="C" src="https://img.shields.io/badge/C-%2300599C.svg?style=flat&logo=c&logoColor=white" />
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white" />
+  <img alt="Azure" src="https://img.shields.io/badge/Azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white" />
+  <img alt="Google Cloud" src="https://img.shields.io/badge/Google_Cloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white" />
+  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-%23E0234E.svg?style=flat&logo=nestjs&logoColor=white" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-6DA55F?style=flat&logo=node.js&logoColor=white" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat&logo=postgresql&logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1.svg?style=flat&logo=mysql&logoColor=white" />
+  <img alt="Canva" src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white" />
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white" />
+  <img alt="Adobe" src="https://img.shields.io/badge/Adobe-%23FF0000.svg?style=flat&logo=adobe&logoColor=white" />
+  <img alt="Blender" src="https://img.shields.io/badge/Blender-%23F5792A.svg?style=flat&logo=blender&logoColor=white" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-%23013243.svg?style=flat&logo=numpy&logoColor=white" />
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white" />
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white" />
+  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-%23F05033.svg?style=flat&logo=git&logoColor=white" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-%23121011.svg?style=flat&logo=github&logoColor=white" />
+  <img alt="Godot Engine" src="https://img.shields.io/badge/Godot-%23FFFFFF.svg?style=flat&logo=godot-engine&logoColor=478CBF" />
+</p>
+
+### 📊 GitHub stats
+
+<p>
+  <img src="https://github-readme-stats.shion.dev/api?username=pratikshasingh1537-sudo&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub stats" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=pratikshasingh1537-sudo&theme=dark&hide_border=false" alt="GitHub contribution streak" />
+  <br/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=pratikshasingh1537-sudo&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most used languages" />
+</p>
+
+### 🏆 GitHub trophies
+
+<p>
+  <img src="https://github-profile-trophy.vercel.app/?username=pratikshasingh1537-sudo&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub trophies" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pratikshasingh1537-sudo&icon=8&color=13" alt="Profile views" />
+</p>
 
 ---
 
