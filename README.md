@@ -1,9 +1,6 @@
 <!-- Profile README for pratikshasingh1537-sudo -->
 
 <h1 align="center">Hey, I'm Pratiksha 👋</h1>
-<p align="center">
-  <img src="profile-gitblock.svg" alt="Aetherion — Learn. Explore. Build." width="100%" />
-</p>
 
 <p align="center">
   <strong>Building, learning, and turning ideas into working projects.</strong><br/>
